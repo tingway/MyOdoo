@@ -1,7 +1,8 @@
 import os
 
 # 定義根目錄路徑
-base_path = r'D:\odoo18'
+# base_path = r'MyOdooForTest'
+base_path = os.getcwd()
 
 # 定義要建立的子資料夾清單
 subfolders = ['addons', 'config', 'postgresql', 'odoo-data']
